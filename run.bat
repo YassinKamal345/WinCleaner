@@ -1,4 +1,5 @@
 @echo off
 REM WinCleaner launcher
-python cleaner.py
-pause
+cd /d "%~dp0"
+python "%~dp0cleaner.py" %*
+if errorlevel 1 pause
